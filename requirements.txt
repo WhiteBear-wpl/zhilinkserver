@@ -1,0 +1,37 @@
+# FastAPI & Server
+fastapi==0.104.1
+uvicorn[standard]==0.24.0
+python-multipart==0.0.6
+
+# Database
+sqlalchemy[asyncio]==2.0.36
+asyncpg==0.31.0
+alembic==1.13.0
+
+# Auth
+python-jose[cryptography]==3.3.0
+passlib[bcrypt]==1.7.4
+bcrypt==4.0.1
+
+# Redis
+redis==5.0.2
+
+# Validation
+pydantic==2.13.4
+pydantic-settings==2.1.0
+email-validator==2.1.0    # required by pydantic EmailStr
+
+# Testing (第3周再加 allure-pytest, 它需要本机 Java 环境)
+pytest==7.4.3
+pytest-asyncio==0.21.1
+httpx==0.25.2             # AsyncClient for pytest
+pytest-html==4.1.1        # 可读的 HTML 报告，无需额外依赖
+# allure-pytest==2.13.2   # 第3周引入，需 Allure CLI + Java
+
+# Utils
+python-dateutil==2.8.2
+aiosqlite==0.19.0
+python-dotenv==1.0.0
+
+# Scheduler
+apscheduler==3.10.4

@@ -66,7 +66,7 @@ async def lifespan(app: FastAPI):
             )
 
         sla_exists = await session.execute(select(SLARule))
-        if sla_exists.scalar_one_or_none() is None:
+        if not sla_exists.scalars().first():
             session.add(
                 SLARule(category=None, priority=Priority.NORMAL, response_minutes=30, resolution_minutes=240)
             )
